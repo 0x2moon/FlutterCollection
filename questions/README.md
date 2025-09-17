@@ -1,6 +1,7 @@
 # questions
 
 A new Flutter project.
+This project consists of a small quiz of questions
 
 ## Getting Started
 
